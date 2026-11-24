@@ -4,6 +4,12 @@ Choose ONE: Campus Delivery Agent, After-Hours Cleaning Robot, or Library Retrie
 
 [Create your private project copy](https://github.com/AliElzaileek/cs453-ai-project-starter/generate)
 
+## Current update - Phase 2
+
+After the Lab 08 and Lab 09 cores, existing students follow the [Phase 2 update](updates/phase2/README.md). Download the new starter into your **existing** private repository as phase2_reasoning.ipynb. Keep your Phase 1 project.ipynb and submitted commit. Do not create a second repository. The original two-week instructions below describe Phase 1, not a new deadline for Phase 2.
+
+[Easy expert-systems study lab](references/expert-systems-easy.ipynb) | [Easy uncertainty study lab](references/uncertainty-easy.ipynb)
+
 ## Start here
 
 1. On the professor's starter repository select **Use this template > Create a new repository**; choose **Private** and name your copy `cs453-ai-project`. Do not fork the public starter or submit a branch to it.
