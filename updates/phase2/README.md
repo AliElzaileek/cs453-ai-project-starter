@@ -1,41 +1,42 @@
-# CS453 Project Phase 2 v1.0 - Knowledge and Uncertainty
+# Phase 2 — Prepare Mission Data (v2.0)
 
-Begin after the guided Lab 08 and Lab 09 cores. Continue your SAME project and SAME private repository. Do not use the template button again and do not replace your completed project.ipynb.
+This replaces the earlier rules/Bayes Phase 2. Complete this stage after **Lab 10: Machine Learning Foundations**. Keep your Phase 1 project, chosen story and private repository. The original two-week schedule describes Phase 1; the professor announces the Phase 2 deadline and assessment arrangements in Google Classroom.
 
-## Get the update
+## Your task
 
-1. Commit your current Phase 1 work and record the commit link.
-2. Download [phase2_reasoning_STARTER.ipynb](phase2_reasoning_STARTER.ipynb) from this folder. Use the file's Raw/Download control to obtain the notebook, not the GitHub page HTML.
-3. Upload it to the root of your EXISTING private repository as `phase2_reasoning.ipynb`.
-4. Open that new notebook in Colab. Copy only your OWN Phase 1 graph/setup and needed search functions into its first code cell. It must run independently; two Colab notebooks do not share variables.
-5. Follow Parts A-E, update your README with run steps for both notebooks, and commit progress.
-6. Restart/run-all, verify the committed version in a fresh Colab session, and submit your repository URL + NEW final commit URL in the Phase 2 Classroom assignment. The professor announces the deadline and assessment allocation. No new repository, pull request or merge is required.
+Prepare supplied synthetic mission records for a future delay classifier. Use the same delivery, cleaning or retrieval story as Phase 1. You do not need to collect data or change your map. All choices use the same small dataset and requirements. Allow approximately 2–3 hours after the lab, with extra time if you need to review pandas.
 
-A repository created from a template does not automatically receive template changes. For later corrections, read the change note and copy only the identified new instructions/cells; never replace your working notebook wholesale.
+1. Explain the prediction question: predict a mission's recorded delay from information known before execution. Identify four inputs, the label and the identifier.
+2. Inspect training examples, columns, missing measurements and exact duplicates.
+3. Complete `prepare_data`: work on a copy, remove exact duplicates, reject conflicting IDs, normalize busy-period formatting and replace invalid numeric measurements with missing values. Do not guess missing values or labels.
+4. Run the supplied split helper. Keep 70 training, 15 validation and 15 test missions with no shared IDs. Do not change the supplied split.
+5. Draw one clearly labelled chart using training data only and explain it in 2–3 sentences.
+6. Answer the short questions, disclose sources/help, update your README and verify a fresh run.
 
-## What to implement
+No classifier, accuracy score, rules engine, Bayes calculation, long report, separate test table or Day 7 checkpoint is required for this replacement stage. Later model-training work will reuse the fixed split after the classification lab.
 
-**Part B - Knowledge:** 3-5 positive AND rules as data, a forward-chaining engine (adapt the lab with citation), at least one two-step inference and a chronological explanation trace. Use the conclusion to change an actual decision: proceed, replan, postpone or request permission. Show normal, confirmed-restriction and missing-observation scenarios. Missing is unknown, not false; use explicit facts and avoid contradictory statuses.
+## Get the update into your existing repository
 
-**Parts C-D - Uncertainty:** define the event as one modeled extra mission delay. Use a single noisy alert, with toy prior .10, hit rate .80 and false-alarm rate .20. Implement Bayes and expected time. For a known-permitted mission, compare proceed = route moves + posterior*6 against verify_first = route moves +1. The toy verification action resolves this one modeled delay before starting. Change only the prior to .01 and show the action changes. Do not override known restrictions, treat an alert as a confirmed closure, or put probability into the old A* heuristic.
+Template-created repositories do **not** receive this update automatically. Do not create another repository or use Sync Fork.
 
-Use one existing chosen project:
+1. Download [phase2_data_STARTER.ipynb](phase2_data_STARTER.ipynb) (open the file and use **Download raw file**).
+2. Open it through Colab's Upload tab. Rename your working copy **phase2_data.ipynb**, enter your name/ID and Phase 1 commit URL, and complete it.
+3. The notebook includes an identical embedded copy of both CSV files, so it works without extra uploads. If using CSV files explicitly, use only the supplied [mission records](data/mission_records_raw.csv) and [split manifest](data/mission_split_manifest.csv); upload both into the Colab session or its `data/` folder before running setup. Colab uploads disappear when the runtime resets.
+4. Save the completed notebook to your **own private repository**, beside `project.ipynb`, using Colab's Save a copy in GitHub, or download the notebook and use GitHub **Add file → Upload files**. Drive autosave does not commit to GitHub. Include the CSVs under `data/` if your instructions rely on external files; otherwise document the embedded fallback.
+5. Update README with both notebook names and exact run steps. Reopen the committed notebook in a fresh Colab session and run all cells. An untouched starter printing PENDING messages is incomplete.
+6. Submit your existing repository URL and **new final commit URL** in the Google Classroom assignment. Keep professor `AliElzaileek` invited and select Turn in.
 
-| Choice | Facts/rule outcome | Noisy event |
-|---|---|---|
-| Delivery | Confirmed corridor closure -> replan on a copied graph | Extra mission delay |
-| Cleaning | Confirmed room occupancy -> postpone | Extra mission delay |
-| Retrieval | Confirmed access restriction -> request permission | Extra mission delay |
+Keep `project.ipynb` and its original submitted commit. You do not need to complete `phase2_reasoning.ipynb` for this replacement assignment. If you already worked on it, retain that work and its history; follow the professor's Classroom announcement about credit and deadlines.
 
-A positive permission observation may allow proceeding; a missing one requires checking. The numeric uncertainty exercise uses the same small action-cost model for all three choices so the workload is comparable. If no legal route exists, report no route instead of pretending the mission takes zero time. An already completed task needs no new action.
+## Acceptance criteria
 
-## Evidence and workload
+- Individual work, identity and the same Phase 1 project recorded.
+- Prediction task explained; mission_id and delayed excluded from the four pre-mission inputs.
+- Training examples inspected and one correction explained.
+- Prepared copy contains 100 unique missions; raw data remain unchanged; the three unknown/invalid measurements remain missing.
+- Fixed 70/15/15 split prints with no ID overlap; held-out labels are not used to choose features or charts.
+- One training-only chart with readable title/axes and a short interpretation acknowledging synthetic data.
+- Short questions, sources/help disclosure and README completed.
+- Notebook runs after a fresh restart; final code and visible outputs saved in the same private repository; repository and final commit submitted.
 
-Show runnable demonstrations and short explanations within the notebook, with printed rule traces, posterior values, expected times and chosen actions. There is no separate ten-case table, long results report, Day 7 checkpoint or restoration of old deleted Tasks 3/7/8/9. Plan about 4-6 hours after the two guided lab cores; the instructor adjusts for actual class progress. Phase 2 contributes to the existing final project rather than adding an unannounced assessment.
-
-## Study references
-
-- [Easy Lab 08](../../references/expert-systems-easy.ipynb): five small code cells, original lecture cases, forward chaining.
-- [Easy Lab 09](../../references/uncertainty-easy.ipynb): four small code cells, lecture detector counts, Bayes and action choice.
-
-These are complete teaching references, not completed Phase 2 submissions. Cite adaptations and explain your own work. No external packages, GPU, API, new dataset or hidden runtime state is needed. Teacher notebooks and project solutions are not public attachments.
+Use [data notes](DATA_NOTES.md) and the [Lab 10 study notebook](../../references/ml-foundations.ipynb). This assignment is data preparation; the study notebook uses a different email dataset to teach the techniques.

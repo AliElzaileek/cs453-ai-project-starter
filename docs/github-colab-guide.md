@@ -61,3 +61,7 @@ The submitted commit identifies the checkpoint version for marking, even when yo
 - [GitHub: create a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository)
 - [GitHub: invite collaborators](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository)
 - [GitHub: upload files](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
+
+## Existing students: replacement Phase 2
+
+Do not create a second repository. Follow [the current Phase 2 instructions](../updates/phase2/README.md) to download the data starter, work in Colab and save it as `phase2_data.ipynb` in your existing private repository. Keep `project.ipynb` and its submitted commit. Template-created copies do not update automatically. The old rules/Bayes phase is replaced; preserve completed work and follow Classroom for assessment arrangements.

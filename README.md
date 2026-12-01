@@ -4,11 +4,13 @@ Choose ONE: Campus Delivery Agent, After-Hours Cleaning Robot, or Library Retrie
 
 [Create your private project copy](https://github.com/AliElzaileek/cs453-ai-project-starter/generate)
 
-## Current update - Phase 2
+## Current update - Phase 2 (replacement v2.0)
 
-After the Lab 08 and Lab 09 cores, existing students follow the [Phase 2 update](updates/phase2/README.md). Download the new starter into your **existing** private repository as phase2_reasoning.ipynb. Keep your Phase 1 project.ipynb and submitted commit. Do not create a second repository. The original two-week instructions below describe Phase 1, not a new deadline for Phase 2.
+After **Lab 10**, complete [Phase 2: Prepare Mission Data](updates/phase2/README.md). This replaces the old rules/Bayes Phase 2. Add the new notebook to your **existing private repository** as `phase2_data.ipynb`; keep `project.ipynb` and your Phase 1 submitted commit. Template copies do not update automatically: follow the linked download/save instructions. Retain any old reasoning work and follow Classroom for credit/deadline arrangements.
 
-[Easy expert-systems study lab](references/expert-systems-easy.ipynb) | [Easy uncertainty study lab](references/uncertainty-easy.ipynb)
+Prepare synthetic mission data, use a fixed 70/15/15 split and draw one training-data chart. No classifier or accuracy score is required yet. [Lab 10 study notebook](references/ml-foundations.ipynb) | [Dataset notes](updates/phase2/DATA_NOTES.md)
+
+The original two-week instructions below describe Phase 1, not a new deadline for Phase 2.
 
 ## Start here
 

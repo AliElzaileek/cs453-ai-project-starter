@@ -47,3 +47,10 @@ The final commit link is submitted in Classroom; do not require a commit to cont
 ## Sources and assistance
 
 [Cite adapted course code, other sources, AI tool/help/verification or none used.]
+
+## Phase 2 — Mission data preparation (v2.0)
+
+- `phase2_data.ipynb`: synthetic mission-data inspection, preparation, fixed split and one training chart.
+- Run in Colab CPU with pandas and matplotlib. Open this notebook, restart the session and run all cells. [State whether you use the embedded data fallback or provide the supplied CSVs under data/.]
+- Keep Phase 1 unchanged. [Link your Phase 1 submitted commit and describe the four pre-mission inputs and target.]
+- Submit the repository URL and new final commit URL in Google Classroom after verifying the committed notebook. This replaces the old rules/Bayes Phase 2; retain any previous work/history.

@@ -1,3 +1,12 @@
-# Phase 2 v1.0
+# Phase 2 changelog
 
-Additive extension for Lectures 6 and 7: facts/rules/forward explanations, one Bayes update and expected-time action selection. New self-contained phase2_reasoning.ipynb in each student's existing repository. No changes to the Phase 1 workbook, deleted task decisions, earlier submitted commits or assigned graph/ID variants. Deadlines and assessment allocation are announced in Classroom after labs.
+## v2.0 — Mission data preparation replaces rules/Bayes
+
+- Current assignment is now `phase2_data_STARTER.ipynb`, saved by students as `phase2_data.ipynb`.
+- Adds synthetic mission records, fixed split manifest, data notes and Lab 10 study reference.
+- Withdraws the previous Phase 2 rules/Bayes requirements and removes its starter from the current public tree. Git history is preserved.
+- Phase 1 `project.ipynb`, chosen project and original submitted commit remain unchanged.
+- Existing template copies do not update automatically. Follow README to add this notebook to the same private repository.
+- Already completed old work should be retained. The professor announces any credit and deadline arrangements in Classroom; this changelog does not assign marks or dates.
+
+Expert-systems and uncertainty notebooks under references remain optional course study materials, not required Phase 2 deliverables.
