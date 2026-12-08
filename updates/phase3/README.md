@@ -1,4 +1,4 @@
-# Phase 3 - Predict Mission Delay (v1.1 draft)
+# Phase 3 - Predict Mission Delay (v1.2 draft)
 
 > **Status: DRAFT, not yet released.** Start only when the professor announces this stage in Google Classroom. Deadlines and marks are announced there, not in this file.
 
@@ -10,7 +10,7 @@ Complete this stage after the **Lecture 9 classification lab** and **Lecture 10 
 
 Use a larger synthetic mission file (600 missions) to train ONE classifier that predicts, before a mission starts, whether it will be delayed. Compare it honestly with a baseline that always guesses the most common label.
 
-1. Fill in your **variant card** (data version A-D, model k-NN or decision tree, starting setting) from the professor.
+1. Enter your **own official student ID** as quoted text in Section 0, preserving leading zeros. Run the supplied generator to obtain your data version A–D, model and starting setting. Keep the generated values and record them in your README. No professor-issued allocation is required; the same ID always gives the same assignment.
 2. Reuse your Phase 2 `prepare_data` on the new file. (A fallback version is supplied if yours does not run; cite it.)
 3. Use the fixed 360 / 120 / 120 split. No ID may appear twice.
 4. Report the **majority baseline** on the validation missions.
@@ -26,8 +26,10 @@ No new simulator, no new data collection, no hyperparameter search beyond three 
 
 Template-created repositories do not update automatically. Do not create another repository or use Sync Fork.
 
+**Already started Phase 3?** Download the refreshed starter for reference and replace only the old manual value-entry cell in your existing notebook with the supplied Section 0 student-ID generator. Enter your own ID and keep the generated assignment. The mapping matches the earlier allocation for the same exact ID, so keep your completed answers, original map, data and commit history. Do not replace your completed notebook with the whole blank starter.
+
 1. Download [phase3_classifier_STARTER.ipynb](phase3_classifier_STARTER.ipynb) (open the file and use **Download raw file**).
-2. Open it through Colab's Upload tab, fill in your variant card and complete it. The data are embedded, so no extra upload is needed. (If you prefer files, the CSVs are in [data/](data); upload the two files of your version.)
+2. Open it through Colab's Upload tab, enter your student ID, run the variant generator and complete the notebook. The data are embedded, so no extra upload is needed. (If you prefer files, the CSVs are in [data/](data); upload the two files of your version.)
 3. Save the notebook as **phase3_classifier.ipynb** in your own private repository, beside `project.ipynb` and `phase2_data.ipynb` (Colab: Save a copy in GitHub, or download it and use GitHub **Add file > Upload files**). Drive autosave does not update GitHub.
 4. Update README with all three notebook names and exact run steps. Restart and run all in a fresh Colab session.
 5. Submit your repository URL and the **new final commit URL** in Google Classroom. Keep professor `AliElzaileek` invited and select Turn in.
@@ -36,7 +38,7 @@ Template-created repositories do not update automatically. Do not create another
 
 ## Acceptance criteria
 
-- **P3-1** Your Phase 2 preparation (or the cited fallback) runs on the new file; 600 unique prepared missions; 360 / 120 / 120 printed with no ID overlap.
+- **P3-1** Your official ID generates the data/model/starting-setting assignment without manual overrides; the printed assignment is recorded. Your Phase 2 preparation (or the cited fallback) runs on the new file; 600 unique prepared missions; 360 / 120 / 120 printed with no ID overlap.
 - **P3-2** Majority baseline reported on validation before any model is fitted.
 - **P3-3** Your assigned model is trained with an assigned setting; medians (and any scaling) are fitted on training data only; `mission_id` and `delayed` are not inputs.
 - **P3-4** Exactly three settings compared on validation; the final setting is chosen from validation results and explained. The test set is scored once, after the choice.

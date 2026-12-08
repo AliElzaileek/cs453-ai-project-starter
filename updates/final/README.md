@@ -1,8 +1,8 @@
-# Final Phase - Integrate, Evaluate and Explain (v1.1 draft)
+# Final Phase - Integrate, Evaluate and Explain (v1.2 draft)
 
 > **Status: DRAFT, not yet released.** Start only when the professor announces this stage in Google Classroom. Deadlines and marks are announced there, not in this file.
 
-This is the last stage. You bring your search code (Phase 1) and your delay classifier (Phase 3) together, test the whole system and explain it. Allow about 6-8 hours. You keep your own map, your own variant and your own classifier.
+This is the last stage. Keep the same student ID and automatically generated Phase 3 data/model assignment; no new allocation is required. Keep your Phase 1 map variant unchanged. You bring your search code (Phase 1) and your delay classifier (Phase 3) together, test the whole system and explain it. Allow about 6-8 hours. You keep your own map, your own variant and your own classifier.
 
 ## What the system does
 
