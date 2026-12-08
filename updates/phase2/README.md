@@ -11,7 +11,6 @@ Prepare supplied synthetic mission records for a future delay classifier. Use th
 3. Complete `prepare_data`: work on a copy, remove exact duplicates, reject conflicting IDs, normalize busy-period formatting and replace invalid numeric measurements with missing values. Do not guess missing values or labels.
 4. Run the supplied split helper. Keep 70 training, 15 validation and 15 test missions with no shared IDs. Do not change the supplied split.
 5. Draw one clearly labelled chart using training data only and explain it in 2–3 sentences.
-6. Answer the short questions, disclose sources/help, update your README and verify a fresh run.
 
 No classifier, accuracy score, rules engine, Bayes calculation, long report, separate test table or Day 7 checkpoint is required for this replacement stage. Later model-training work will reuse the fixed split after the classification lab.
 
@@ -36,7 +35,6 @@ Keep `project.ipynb` and its original submitted commit. You do not need to compl
 - Prepared copy contains 100 unique missions; raw data remain unchanged; the three unknown/invalid measurements remain missing.
 - Fixed 70/15/15 split prints with no ID overlap; held-out labels are not used to choose features or charts.
 - One training-only chart with readable title/axes and a short interpretation acknowledging synthetic data.
-- Short questions, sources/help disclosure and README completed.
 - Notebook runs after a fresh restart; final code and visible outputs saved in the same private repository; repository and final commit submitted.
 
 Use [data notes](DATA_NOTES.md) and the [Lab 10 study notebook](../../references/ml-foundations.ipynb). This assignment is data preparation; the study notebook uses a different email dataset to teach the techniques.

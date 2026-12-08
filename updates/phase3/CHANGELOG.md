@@ -1,5 +1,11 @@
 # Phase 3 changelog
 
+## Workbook simplification
+
+- Removed notebook Section 8 (Explain, disclose and submit), its extra written questions and duplicated checklist. Required notebook work now ends at Section 7.
+- Kept the test-scoring task in Section 7 and the general save/submission workflow in README.
+- Removed the written-question acceptance criterion; reproducibility/submission is now P3-7.
+
 ## v1.2 draft - Variants generated from student IDs
 
 - Students enter their own official ID in the notebook; the deterministic helper generates the data version, model and starting setting. Leading zeros remain significant. No individual allocation from the professor is needed.

@@ -1,5 +1,11 @@
 # Phase 2 changelog
 
+## Workbook simplification
+
+- Removed notebook Section 6 (Explain, run and submit), its extra short questions and duplicated checklist.
+- Required notebook work now ends at Section 5. Save/run/submission instructions remain in README.
+- Data, preparation rules, fixed split and training chart requirements are unchanged.
+
 ## v2.0 — Mission data preparation replaces rules/Bayes
 
 - Current assignment is now `phase2_data_STARTER.ipynb`, saved by students as `phase2_data.ipynb`.

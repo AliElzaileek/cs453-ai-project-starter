@@ -18,7 +18,6 @@ Use a larger synthetic mission file (600 missions) to train ONE classifier that 
 6. Compare exactly **three settings** on validation, choose one and explain why.
 7. Show **three validation errors** and say why each may have been hard.
 8. Score the **test set once**. Report baseline and model on the same test missions.
-9. Answer the short questions, disclose sources and help, update your README and verify a fresh run.
 
 No new simulator, no new data collection, no hyperparameter search beyond three settings, no long report. This stage uses scikit-learn.
 
@@ -44,8 +43,7 @@ Template-created repositories do not update automatically. Do not create another
 - **P3-4** Exactly three settings compared on validation; the final setting is chosen from validation results and explained. The test set is scored once, after the choice.
 - **P3-5** Accuracy, recall for the delayed class and a confusion matrix reported for baseline and model on the same missions.
 - **P3-6** Three validation errors shown, each with a one-sentence explanation.
-- **P3-7** Written answers state that the predicted label is a warning and not a calibrated probability, and that the data are synthetic.
-- **P3-8** README updated; notebook runs after a fresh restart; new final commit (or uploaded file) submitted; sources and AI help disclosed.
+- **P3-7** README updated; notebook runs after a fresh restart; new final commit (or uploaded file) submitted; sources and AI help disclosed.
 
 ## Rules
 
