@@ -1,8 +1,8 @@
-# Final Phase - Integrate, Evaluate and Explain (v1.2 draft)
+# Final Phase - Integrate, Evaluate and Explain (v1.3 draft)
 
 > **Status: DRAFT, not yet released.** Start only when the professor announces this stage in Google Classroom. Deadlines and marks are announced there, not in this file.
 
-This is the last stage. Keep the same student ID and automatically generated Phase 3 data/model assignment; no new allocation is required. Keep your Phase 1 map variant unchanged. You bring your search code (Phase 1) and your delay classifier (Phase 3) together, test the whole system and explain it. Allow about 6-8 hours. You keep your own map, your own variant and your own classifier.
+This is the last stage. Keep the same student ID and automatically generated Phase 3 data version; no new allocation is required. Keep your Phase 1 map variant unchanged. You bring your search code (Phase 1) and your delay classifier (Phase 3) together, test the whole system and explain it. Allow about 6-8 hours. You keep your own map, your own variant and your own classifier.
 
 ## What the system does
 
@@ -12,8 +12,8 @@ For a mission, your agent plans a route with A*, counts its moves, and shows an 
 
 - **F-1 Integration:** shown for three missions on your map: one predicted delayed, one not, one with no route using the temporary disconnected-goal fixture described in the notebook.
 - **F-2 Tests:** at least ten tests as a table (name, expected, actual, pass/fail), with expected values written first. They must include: start equals goal; unreachable goal; invalid location; a closed-road case from your variant; an already-completed task; repeated service; and at least four more. Both BFS and A* are covered.
-- **F-3 BFS against A\*:** at least eight different start-goal pairs on your own map, the same pairs for both, with cost and expanded nodes, and an explanation of up to two differing pairs and one equal pair if present; otherwise explain honestly why those cases do not occur.
-- **F-4 Learned warning:** your Phase 3 baseline and classifier numbers restated in one table, with the caveat that small differences on 120 missions may be sampling variation, not proof of improvement. The test set is not rerun.
+- **F-3 BFS against A*:** at least eight different start-goal pairs on your own map, the same pairs for both, with cost and expanded nodes, and an explanation of up to two differing pairs and one equal pair if present; otherwise explain honestly why those cases do not occur.
+- **F-4 Learned warning:** your Phase 3 baseline and provisional classifier VALIDATION correct counts and accuracy restated in one table. Validation guided the choice; this is not a final test result. Test data remain reserved. No recall or confusion matrix is required.
 - **F-5 Failures and limits:** three real failures (input, what happened, why, a possible fix); a limitations paragraph; a short responsible-use note.
 - **F-6 Reproducibility:** README for all notebooks with exact run steps; fresh restart and run-all works; sources and AI help disclosed; at least four real commits over time (or four dated progress snapshots under the technical fallback); final commit URL or fallback file submitted.
 - **F-7 Demo (3-5 minutes):** one mission from input to route to warning, then the BFS-against-A* table.
