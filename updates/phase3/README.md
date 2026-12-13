@@ -1,55 +1,41 @@
-# Phase 3 — Classification following Lab 11 (v2.0 draft)
+# Phase 3 — Build a Mission Delay Predictor (v2.1 draft)
 
 > **Status: DRAFT, not yet released.** Start only when the professor announces this stage in Google Classroom. Deadlines and marks are announced there, not in this file.
 
-Complete after **Lab 11: Supervised Classification**. Keep your Phase 1 project, Phase 2 notebook and existing private repository. Allow about 3–4 hours, adapting the lab's supplied patterns.
+Your agent can plan a route. Can it also warn when a mission might be delayed? Build an advisory predictor using the classification and Python tools already covered in the course. Keep your Phase 1 project, Phase 2 notebook and existing private repository. Allow about 3–4 hours.
 
-## Scope: the same methods as Lab 11
+## Your task
 
-| Lab 11 | Phase 3 application |
-|---|---|
-| Synthetic emails | Supplied synthetic mission records |
-| Feature inputs X and recorded spam answers y | Four pre-mission inputs X and recorded delayed answers y |
-| Constant-no DummyClassifier baseline | Same constant-no baseline on validation |
-| Pipeline + SimpleImputer(strategy="median") | Same training-fitted imputation for both classifiers |
-| Depth-1/depth-3 trees | Same two tree settings |
-| K=1/K=5 KNN with MinMaxScaler | Same K values, uniform votes and brute-force lookup |
-| Training and validation correct counts/accuracy | Same comparison and provisional validation choice; first listed wins ties |
-| New emails without recorded labels | Three supplied unlabelled mission inputs and one changed input |
-| Test examples reserved | Test examples reserved; no predictions or scores on them |
+1. Enter your official student ID as quoted text, preserving leading zeros. It selects data version A–D. Use the supplied 600-mission file and fixed manifest: 360 training, 120 validation and 120 reserved test IDs. Everyone compares the four candidates below; your ID selects data only.
+2. Reuse your Phase 2 preparation function, or cite the supplied fallback. Use the supplied encoding to form X from route_moves, workload_count, service_effort and busy_period. The recorded answer y is delayed. Keep mission_id, scenario names and delayed out of X. Preparation learns medians/ranges from training data only.
+3. Implement a constant-no DummyClassifier baseline, then build and fit a depth-1 decision tree and K=5 KNN. Use Pipeline and SimpleImputer(strategy="median") for both; include MinMaxScaler for KNN, with uniform votes and brute-force lookup. Use random_state=SEED for trees. Report validation accuracy and run the supplied tree/neighbour inspection.
+4. Construct your own candidates dictionary, in this order: Tree depth=1, Tree depth=3, KNN K=1, KNN K=5. Reuse your two initial pipelines and construct the other two with the same preparation. Write one loop that reports training/validation correct counts and accuracy on the same rows. Choose the highest validation accuracy, keeping the first listed candidate on a tie; retain selected_name and the fitted selected_model.
+5. Design three named missions that fit your delivery, cleaning or retrieval story. Use route_moves 0–7, workload_count 0–8, service_effort 1–5 and busy_period yes/no; include both busy-period values and at least two workload levels. Encode and predict without refitting. Print the names, inputs and predictions. There are no recorded answers for these missions, so do not calculate accuracy.
+6. Choose one mission and change exactly one input. Record an expected yes/no prediction before running the changed case, then print the original/changed inputs, predictions and expectation. Keep the fitted model fixed. An unchanged prediction or an incorrect expectation is acceptable; report the actual behaviour.
 
-No test evaluation, recall, confusion matrix, three-error report, extra setting search, StandardScaler, manual imputation helpers, or additional written-question/checklist section is required. Tree/neighbour inspection code is supplied as in the lab. Model accuracy need not beat a reference threshold; report the actual results honestly.
+Loading, split integrity, feature encoding and inspection helpers are supplied. You write the model pipelines, comparison/selection code and mission experiments. All methods are within the classification material already taught. Use only the four declared candidates; no additional algorithms, metrics or parameter search are required. Test data remain reserved. A good synthetic score is not evidence of real-world reliability, and the warning is advisory.
 
-## Required work
-
-1. Enter your official student ID as quoted text in Section 0, preserving leading zeros. It automatically selects data version A–D. Everyone now compares BOTH classifiers and the SAME four candidates; the older assigned model and starting setting are withdrawn. Your data version and Phase 1 map remain unchanged for the same ID.
-2. Reuse your Phase 2 preparation function, or cite the supplied fallback. The supplied helper separates 360 training / 120 validation / 120 reserved test IDs and prepares only development rows. Do not inspect or use the reserved test measurements/labels.
-3. Use the supplied Lab 11-style encoding. Keep mission_id and delayed out of X; match each feature row with its recorded answer in y.
-4. Fit the constant-no baseline, then tree depth=1 and KNN K=5 pipelines, using training examples only; print validation correct counts/accuracy. Run the supplied inspection code.
-5. Compare exactly Tree depth=1, Tree depth=3, KNN K=1, KNN K=5 in that order, as in Lab 11. Print training/validation correct counts and accuracy. Choose provisionally by validation accuracy and the declared first-listed tie rule; retain the fitted selected_model.
-6. Predict the three supplied unlabelled missions with the fitted pipeline and run the supplied single-input-change practice. Do not calculate accuracy for unlabelled examples or fit again.
-
-**Data continuity:** use the existing 600-mission file and its fixed manifest. Reuse your Phase 2 cleaning function, not its 100-mission data/split. This explicitly supersedes the old future split-reuse plan; do not redo or overwrite Phase 2. No new data collection or simulator is needed. The label is an advisory teaching prediction, not a calibrated real-world probability.
+**Data continuity:** reuse the existing 600-mission data and fixed manifest. Reuse your Phase 2 cleaning function, not its 100-mission file/split. This supersedes the earlier future split-reuse plan; keep completed Phase 2 work intact. No new data collection or simulator is needed.
 
 ## Save and submit
 
-Template copies do not update automatically. Use your SAME private repository; do not create a new repository or Sync Fork.
+Template copies do not update automatically. Use your SAME private repository.
 
-1. Download [phase3_classifier_STARTER.ipynb](phase3_classifier_STARTER.ipynb), open it in Colab, enter your ID and complete it. Both CSVs are embedded; optional files are under [data/](data).
-2. Save as **phase3_classifier.ipynb**, beside project.ipynb and phase2_data.ipynb. Explicitly save to GitHub, or download/upload the completed file; Drive autosave does not update GitHub.
-3. Update README with exact run steps. Restart/run all and save the completed notebook and visible outputs. Submit your repository URL and new final commit URL in Google Classroom; keep AliElzaileek invited and select Turn in. Deadlines are announced there.
+1. Download [phase3_classifier_STARTER.ipynb](phase3_classifier_STARTER.ipynb), open it in Colab, enter your ID and complete it. CSVs are embedded; optional files are under [data/](data).
+2. Save as **phase3_classifier.ipynb**, beside project.ipynb and phase2_data.ipynb. Explicitly save to GitHub, or download/upload the file; Drive autosave does not update GitHub.
+3. Update README with exact run steps. Restart/run all and save the completed notebook with visible outputs. Submit your repository URL and new final commit URL in Google Classroom; keep AliElzaileek invited and select Turn in. Deadlines and marks are announced there.
 
-**Already started?** Keep your old work/history. Use the refreshed notebook as a reference and adapt your working copy to the six tasks above. Your ID's data version is unchanged. Replace the older model assignment/search/test-scoring code with the four Lab 11 candidates and validation-only workflow. Old test scores are not required or assessed; do not use them to choose a new model. The currently reserved records may already have been seen in older work, so do not later claim they are an untouched final evaluation without arranging a fresh independent test with the professor.
+**Already started?** Preserve your work/history and adapt your working copy using the refreshed starter. Your ID's data version is unchanged. Everyone now uses the four declared candidates and validation-only selection. Old test scores are not required or assessed; do not use them to choose a new model or later describe previously viewed records as an untouched final evaluation. A later independent test would require fresh arrangements with the professor.
 
-If GitHub fails, upload the completed notebook to Classroom and share the Colab link privately with the professor's announced Google account (Viewer). No public sharing is required. There is no penalty for the technical failure itself; the same work/explanation criteria apply.
+If GitHub fails, upload the completed notebook to Classroom and share Colab privately with the professor's announced Google account (Viewer). No public sharing is required. There is no penalty for the technical failure itself; the same work/explanation criteria apply.
 
 ## Acceptance criteria
 
-- **P3-1:** Your ID generates the data version; supplied split counts and ID separation are correct; the test partition remains unused.
-- **P3-2:** X/y use the declared feature schema; preparation matches Phase 2 or cites the fallback; no identifier/target leaks into inputs.
-- **P3-3:** Constant-no baseline and both initial classifiers run; imputation/scaling fit on training only; tree/neighbour inspection runs.
-- **P3-4:** The exact four Lab 11 candidates are compared on the same validation rows using correct counts and accuracy; provisional selection follows the declared tie rule.
-- **P3-5:** New unlabelled predictions and the single-input-change example run without retraining or an invented correctness score.
-- **P3-6:** The saved notebook runs from a fresh session; README/run steps, source/help disclosure and submission are complete. No extra short-answer section is assigned.
+- **P3-1:** ID-generated data version, correct fixed split counts and separated IDs; reserved test rows unused.
+- **P3-2:** Correct preparation and X/y schema; no identifier, scenario name or target leakage; training-only fitted preprocessing.
+- **P3-3:** Constant-no baseline and both initial classifier pipelines run; validation results and supplied inspection are visible.
+- **P3-4:** Student-written four-candidate dictionary and shared comparison loop; correct counts/accuracy and declared validation selection/tie rule.
+- **P3-5:** Three student-designed named missions satisfy the stated ranges/variation; one input-change experiment shows expectation and actual behaviour without retraining or invented accuracy.
+- **P3-6:** Fresh run works; notebook outputs, README/run steps, source/help disclosure and submission are complete.
 
-Individual work. Cite adapted lab code and the fallback if used, and disclose permitted AI assistance and verification. Keep assessment work private. Use [data notes](DATA_NOTES.md) and the [Lab 11 study reference](classifier_warmup.ipynb); the reference uses email data, while your project uses missions.
+Individual work. Cite course code and the fallback if adapted, and disclose permitted AI assistance and how you checked it. Keep assessment work private. See [data notes](DATA_NOTES.md) for the schema and dataset limits. No additional written-question or checklist section is assigned.
